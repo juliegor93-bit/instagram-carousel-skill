@@ -1,0 +1,6 @@
+.DS_Store
+carousel.config.json
+**/carousel.config.json
+.local/
+photos/
+exports/

@@ -1,0 +1,8 @@
+{
+  "photo_source": "",
+  "photo_usage_log": ".local/carousel-photo-usage.json",
+  "editor": "FigCraft",
+  "canvas": {"width": 1080, "height": 1350},
+  "fonts": {"heading": "Georgia Bold", "body": "Arial"},
+  "palette": {"pink": "#F778B0", "lime": "#DFFF35", "white": "#FFFFFF", "ink": "#171B20", "light": "#F1F2F4"}
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Instagram-карусели"
+  short_description: "Сторителлинг, личные фото и редакционный коллаж"
+  default_prompt: "Используй $instagram-carousel, чтобы подготовить и сверстать карусель из моего текста с фотографиями на весь фон."
+policy:
+  allow_implicit_invocation: true
