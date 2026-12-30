@@ -1,0 +1,4 @@
+interface:
+  display_name: "Монтаж постов про детство"
+  short_description: "Семейные истории и карусели в OpenPencil"
+  default_prompt: "Используй $montazh-postov-pro-detstvo, чтобы собрать из моего текста и фотографий карусель о детстве в OpenPencil."
